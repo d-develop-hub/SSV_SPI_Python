@@ -1,0 +1,3 @@
+spidev
+numpy
+opencv-python
