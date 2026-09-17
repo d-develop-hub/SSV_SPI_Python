@@ -90,7 +90,7 @@ GUI版はデスクトップ環境で実行してください。
 
 | 項目 | 確認環境 |
 |---|---|
-| ボード | Raspberry Pi 4 Model B |
+| ボード | Raspberry Pi 4 Model B 2GB|
 | OS | Raspberry Pi OS 13（64 bit） |
 | SPIデバイス | `/dev/spidev0.0` |
 | Python | 3.13.5 |
